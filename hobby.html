@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>งานอดิเรกของฉัน</title>
+    <style>
+        /* กำหนดฟอนต์และพื้นหลัง */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6; 
+            color: #333;
+        }
+
+        /* ส่วนหัวและเมนู */
+        header {
+            background-color: #4A90E2; 
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white; 
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ส่วนเนื้อหา */
+        .content {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* ป้องกันไม่ให้เนื้อหาส่วนล่างไหลขึ้นมาปน */
+        .content::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* จัดการกล่องรวมรูปภาพ (Gallery) */
+        .hobby-gallery {
+            display: flex;          
+            flex-wrap: wrap;        
+            gap: 20px;              
+            justify-content: center; 
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* จัดการแต่ละรูปและคำบรรยาย */
+        .hobby-item {
+            width: 200px;           
+            text-align: center;     
+        }
+
+        .hobby-item img {
+            width: 100%;            
+            height: 150px;          
+            object-fit: cover;      
+            border-radius: 8px;     
+            border: 2px solid #ddd;
+            transition: 0.3s; /* เพิ่มลูกเล่นเวลาเอาเมาส์วาง */
+        }
+
+        .hobby-item img:hover {
+            border-color: #4A90E2;
+            transform: scale(1.05);
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            text-align: center;
+            padding: 10px;
+            font-size: 0.8em;
+            color: #f38b8b;
+            background-color: #834545;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ยินดีต้อนรับสู่เว็บไซต์ของฉัน</h1>
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="hobby.html">งานอดิเรก</a>
+            <a href="skill.html">ความฝันของฉัน</a>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>งานอดิเรกของฉัน</h2>
+        <p>นี่คือภาพกิจกรรมที่ฉันชอบทำเวลาว่างครับ:</p>
+
+        <div class="hobby-gallery">
+            
+            <div class="hobby-item">
+                <img src="football.jpg" alt="เตะฟุตบอล">
+                <p>เตะฟุตบอลกับเพื่อน</p>
+            </div>
+
+            <div class="hobby-item">
+                <img src="bicycle.jpg" alt="ปั่นจักรยาน">
+                <p>ปั่นจักรยาน</p>
+            </div>
+
+            <div class="hobby-item">
+                <img src="drawing.jpg" alt="วาดรูป">
+                <p>ฝึกวาดรูปการ์ตูน</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <div style="margin-top: 20px;">
+            <p><strong>• เล่นฟุตบอล:</strong> ช่วยให้ร่างกายแข็งแรง</p>
+            <p><strong>• อ่านหนังสือ:</strong> ได้รับความรู้ใหม่ๆ</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 สร้างโดย [ชื่อของคุณ]</p>
+    </footer>
+
+</body>
+</html>
